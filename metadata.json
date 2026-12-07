@@ -1,0 +1,6 @@
+{
+  "name": "CENTRA",
+  "description": "Everything, in its place. A calm, minimalist personal productivity workspace.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

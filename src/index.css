@@ -1,0 +1,98 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@layer base {
+  :root {
+    --font-sans: -apple-system, BlinkMacSystemFont, "SF Pro Text", "SF Pro Display", system-ui, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    --font-display: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", system-ui, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    --font-mono: ui-monospace, "SF Mono", SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+
+    /* CENTRA Light Theme */
+    --bg-canvas: #F5F5F7;
+    --bg-sidebar: #EFEFF2;
+    --bg-surface: #FFFFFF;
+    --bg-surface-elevated: #FFFFFF;
+    --bg-surface-muted: #F5F5F7;
+    --bg-hover: rgba(0, 0, 0, 0.04);
+
+    --text-primary: #1D1D1F;
+    --text-secondary: #86868B;
+    --text-tertiary: #AEAEB2;
+
+    --accent: #4779D5;
+    --accent-hover: #3B6BC4;
+    --accent-soft: rgba(71, 121, 213, 0.11);
+
+    --border-subtle: #E5E5EA;
+    --border-hairline: rgba(29, 29, 31, 0.07);
+    --shadow-surface: 0 1px 2px rgba(0, 0, 0, 0.03), 0 4px 14px rgba(0, 0, 0, 0.025);
+    --shadow-modal: 0 20px 50px rgba(0, 0, 0, 0.12), 0 2px 8px rgba(0, 0, 0, 0.05);
+  }
+
+  .dark {
+    /* CENTRA Dark Theme (macOS native dark appearance) */
+    --bg-canvas: #1C1C1E;
+    --bg-sidebar: #222224;
+    --bg-surface: #2C2C2E;
+    --bg-surface-elevated: #38383A;
+    --bg-surface-muted: #242426;
+    --bg-hover: rgba(255, 255, 255, 0.06);
+
+    --text-primary: #F5F5F7;
+    --text-secondary: #98989D;
+    --text-tertiary: #636366;
+
+    --accent: #5E91F5;
+    --accent-hover: #709FF7;
+    --accent-soft: rgba(94, 145, 245, 0.16);
+
+    --border-subtle: #3A3A3C;
+    --border-hairline: rgba(255, 255, 255, 0.08);
+    --shadow-surface: 0 1px 2px rgba(0, 0, 0, 0.22), 0 6px 18px rgba(0, 0, 0, 0.14);
+    --shadow-modal: 0 24px 60px rgba(0, 0, 0, 0.48), 0 2px 10px rgba(0, 0, 0, 0.3);
+  }
+
+  html {
+    font-family: var(--font-sans);
+    background-color: var(--bg-canvas);
+    color: var(--text-primary);
+    scroll-behavior: smooth;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: var(--font-display);
+  }
+
+  .font-mono {
+    font-family: var(--font-mono);
+  }
+}
+
+/* Subtle macOS-style scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(134, 134, 139, 0.25);
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(134, 134, 139, 0.42);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
